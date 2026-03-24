@@ -1,0 +1,12 @@
+epochs: 50           # Train for 50 epochs
+batch: 16            # 16 images per batch
+imgsz: 640           # Image size 640x640 pixels
+optimizer: "Adam"    # Use Adam optimizer
+lr0: 0.001           # Initial learning rate
+patience: 10         # Early stopping after 10 epochs without improvement
+device: 0  # Will use your RTX 4060
+
+# Advanced options
+freeze: 22          # Freeze first 22 layers (default: backbone only)
+warmup_epochs: 3    # Warmup period before unfreezing
+amp: true          # Automatic Mixed Precision (default: true)

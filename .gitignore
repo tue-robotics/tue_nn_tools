@@ -1,0 +1,38 @@
+# Datasets - typically large and not needed in version control
+# Datasets - typically large and not needed in version control
+datasets/
+datasets/**
+coco_rebalanced/
+*.h5
+
+# Model weights - large binary files
+*.pt
+models/
+
+# Training runs and reports
+# Evaluation and training reports
+evaluation_reports/
+evaluation_reports/**
+reports/
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

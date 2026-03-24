@@ -1,0 +1,7 @@
+hsv_h: 0.015        # Hue variation (color shifts)
+hsv_s: 0.7          # Saturation variation (color intensity)
+hsv_v: 0.4          # Value variation (brightness)
+degrees: 0.0        # No rotation
+translate: 0.1      # Shift images up to 10%
+scale: 0.5          # Scale images 50-150%
+mosaic: 1.0         # Use mosaic augmentation (combines 4 images)
