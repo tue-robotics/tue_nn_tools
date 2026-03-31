@@ -4,6 +4,7 @@ datasets/
 datasets/**
 coco_rebalanced/
 *.h5
+coco2017labels-segments.zip
 
 # Model weights - large binary files
 *.pt
