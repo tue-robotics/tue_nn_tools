@@ -1,0 +1,13 @@
+dataset: "C:\\COURSES\\train_yolov8\\datasets\\coco128\\coco128.yaml"
+openimages_dir: "C:\\COURSES\\train_yolov8\\datasets\\openimages_subset"
+img_size: 640
+conf: 0.8
+iou: 0.6
+device: 0  # set to "cpu" if no GPU
+
+model_paths:
+  yolov8n: "yolov8n.pt"
+  yolo26n: "yolo26n.pt"
+
+reports_dir: "evaluation_reports"
+output_dir: "output_predictions"
